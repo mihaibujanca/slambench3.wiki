@@ -40,7 +40,7 @@ bool setup_sensors(SLAMBenchLibraryHelper *slam_settings)
   rgb_sensor = sensor_finder.FindOne(slam_settings->get_sensors(), {{"camera_type", "rgb"}});
   if(rgb_sensor == nullptr)
   {
-    std::cerr << "Invalid sensors found, RGB not found." << std::endl;
+    std::cerr << "RGB sensor not found." << std::endl;
     return false;
   }
   if(rgb_sensor->PixelFormat != slambench::io::pixelformat::RGB_III_888)
